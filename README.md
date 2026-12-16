@@ -6,6 +6,16 @@ Lexicon is a lightweight, offline dictionary for Linux Wayland desktops. Select 
 
 No browser tabs. No accounts. No cloud services. Just your dictionary, right where you need it.
 
+## At a glance
+
+| | |
+|---|---|
+| **Dictionary** | WordNet 3.0 definitions with IPA and respellings from the CMU Pronouncing Dictionary |
+| **Offline translation** | 6 language directions via Bergamot (`en↔de`, `en↔es`, `en↔et`), installed as separate model packs |
+| **Lookups** | Highlight text on Wayland and trigger the popup, or run `lexicon lookup [word]`; definitions never touch the network |
+| **Release** | v0.3.0 — bootstrap installer verifies release checksums, installs to `~/.local/bin`, and sets up the systemd user service |
+| **Tests** | 233 Go test functions across 33 test files |
+
 ## Demo
 
 https://github.com/user-attachments/assets/7323cd59-56a2-4ab7-8788-c44756e27b90
